@@ -1,6 +1,7 @@
 #include<iostream>
 #include<vector>
 #include<algorithm>
+#include<string>
 using namespace std;
 
 void stableSort(vector<string>&a)
@@ -27,7 +28,6 @@ int main(){
 		cin>>temp;
 		arr.push_back(temp);
 	}
-	display(arr);
 	stableSort(arr);
 	display(arr);
 }
